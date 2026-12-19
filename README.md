@@ -2,7 +2,7 @@
 
   <img src="./dev-niqabi.jpg" alt="Niqabi Dev Girl" width="170" style="border-radius: 16px;" />
 
-  # Hi, I'm [Your Name] 👋
+  # Hi, I'm Tasmia Riaz. 👋
   **Full-Stack & Systems Builder** · Next.js, TypeScript, Linux & Networking
 
   [![GitHub](https://img.shields.io/badge/GitHub-Profile-111111?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
