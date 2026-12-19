@@ -1,25 +1,27 @@
 <div align="center">
 
-  <img src="./dev-niqabi.jpg" alt="Niqabi Dev Girl" width="170" style="border-radius: 16px;" />
+  <!-- Animated Developer Coding GIF -->
+  <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="420" alt="Developer Coding" />
 
-  # Hi, I'm Tasmia Riaz. 👋
-  **Full-Stack & Systems Builder** · Next.js, TypeScript, Linux & Networking
+  <br/>
 
-  [![GitHub](https://img.shields.io/badge/GitHub-Profile-111111?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-  [![Portfolio](https://img.shields.io/badge/Live_Demos-Vercel-000000?style=for-the-badge&logo=vercel)](https://YOUR_PORTFOLIO_URL)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN)
+  <!-- Auto-Typing Animated Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=520&lines=Hi+%F0%9F%91%8B%2C+I'm+%5BYour+Name%5D;Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+Linux" alt="Typing SVG" />
+
+  <p>
+    <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-Profile-111111?style=for-the-badge&logo=github" /></a>
+    <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Live_Demos-Vercel-000000?style=for-the-badge&logo=vercel" /></a>
+    <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  </p>
 
 </div>
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,linux,git,github,vscode,figma,vercel" />
+</p>
 
 ### 🚀 Featured Builds
 - **AuraScript** — AI-assisted handwriting & OCEAN personality web app built with Next.js, React, and Tailwind CSS.
